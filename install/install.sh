@@ -1,6 +1,6 @@
 #!/bin/sh
 # hpt installer for macOS and Linux.
-#   curl -fsSL https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.sh | sh
 #   ... | sh -s -- --manual      show and confirm each step, create no background service
 #   ... | sh -s -- --uninstall   remove everything hpt installed
 #   ... | sh -s -- --update      replace an installed hpt with the latest release (what hpt --update runs)
@@ -9,7 +9,7 @@
 # Needs no admin rights. Questions are read from the terminal, so piping into sh works.
 set -eu
 
-REPO=${HPT_REPO:-debarjunthakur/hpt}
+REPO=${HPT_REPO:-Itshardtofindagoodname/hpt}
 if [ -n "${HPT_BASE_URL:-}" ]; then BASE=$HPT_BASE_URL
 elif [ -n "${HPT_VERSION:-}" ]; then BASE=https://github.com/$REPO/releases/download/$HPT_VERSION
 else BASE=https://github.com/$REPO/releases/latest/download; fi
@@ -27,7 +27,7 @@ fail() { printf 'hpt installer: %s\n' "$*" >&2; exit 1; }
 usage() {
   cat <<'EOF'
 hpt installer for macOS and Linux
-  curl -fsSL https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.sh | sh
+  curl -fsSL https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.sh | sh
   ... | sh -s -- --manual      show and confirm each step, create no background service
   ... | sh -s -- --uninstall   remove everything hpt installed
   ... | sh -s -- --update      replace an installed hpt with the latest release (what hpt --update runs)

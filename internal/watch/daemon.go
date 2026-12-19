@@ -11,8 +11,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/index"
-	"github.com/debarjunthakur/hpt/internal/ipc"
+	"github.com/Itshardtofindagoodname/hpt/internal/index"
+	"github.com/Itshardtofindagoodname/hpt/internal/ipc"
 )
 
 const (

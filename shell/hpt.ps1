@@ -31,7 +31,7 @@ function Update-Hpt {
     try {
         $env:HPT_INSTALL_DIR = Split-Path -Parent $helper.Source
         try { [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12 } catch { }
-        $base = 'https://raw.githubusercontent.com/debarjunthakur/hpt/main/install'
+        $base = 'https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install'
         if ($env:OS -ne 'Windows_NT') { # PowerShell on macOS or Linux: the sh installer owns the program
             $script = [IO.Path]::GetTempFileName()
             try {

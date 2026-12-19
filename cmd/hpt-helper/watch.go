@@ -8,8 +8,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/debarjunthakur/hpt/internal/config"
-	"github.com/debarjunthakur/hpt/internal/watch"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/watch"
 )
 
 const maxLogBytes = 1 << 20

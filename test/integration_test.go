@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/ipc"
-	"github.com/debarjunthakur/hpt/internal/watch"
+	"github.com/Itshardtofindagoodname/hpt/internal/ipc"
+	"github.com/Itshardtofindagoodname/hpt/internal/watch"
 )
 
 var excludes = map[string]bool{"node_modules": true, ".git": true}

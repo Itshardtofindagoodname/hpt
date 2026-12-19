@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/debarjunthakur/hpt"
+	"github.com/Itshardtofindagoodname/hpt"
 )
 
 // Command is one "hpt NAME TARGET" command.

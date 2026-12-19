@@ -1,8 +1,8 @@
 # hpt installer for Windows (PowerShell 5.1 and 7+). No admin rights needed.
-#   irm https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.ps1 | iex
-#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.ps1))) -Manual
-#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.ps1))) -Uninstall
-#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.ps1))) -Update
+#   irm https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.ps1 | iex
+#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.ps1))) -Manual
+#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.ps1))) -Uninstall
+#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.ps1))) -Update
 # Options: -Auto, -Manual (confirm each step, no background task), -NoService (auto, but no background task),
 #          -Update (replace an installed hpt with the latest release; what hpt --update runs),
 #          -Uninstall, -Yes (no questions, for scripts)
@@ -22,7 +22,7 @@ if ($PSVersionTable.PSVersion.Major -le 5) {
     $env:PSModulePath = @($env:PSModulePath -split ';' | Where-Object { $_ -notmatch '\\PowerShell\\|Microsoft\.PowerShell_' }) -join ';'
 }
 
-$Repo = if ($env:HPT_REPO) { $env:HPT_REPO } else { 'debarjunthakur/hpt' }
+$Repo = if ($env:HPT_REPO) { $env:HPT_REPO } else { 'Itshardtofindagoodname/hpt' }
 $Base = if ($env:HPT_BASE_URL) { $env:HPT_BASE_URL }
         elseif ($env:HPT_VERSION) { "https://github.com/$Repo/releases/download/$($env:HPT_VERSION)" }
         else { "https://github.com/$Repo/releases/latest/download" }

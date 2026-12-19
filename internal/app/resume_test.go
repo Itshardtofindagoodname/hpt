@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/state"
+	"github.com/Itshardtofindagoodname/hpt/internal/state"
 )
 
 func (f *fixture) lastRun() string {

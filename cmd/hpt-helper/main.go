@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/debarjunthakur/hpt/internal/config"
-	"github.com/debarjunthakur/hpt/internal/ipc"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/ipc"
 )
 
 // version is set at build time with -ldflags "-X main.version=...".

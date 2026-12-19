@@ -11,10 +11,10 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/debarjunthakur/hpt/internal/config"
-	"github.com/debarjunthakur/hpt/internal/launch"
-	"github.com/debarjunthakur/hpt/internal/picker"
-	"github.com/debarjunthakur/hpt/internal/state"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/launch"
+	"github.com/Itshardtofindagoodname/hpt/internal/picker"
+	"github.com/Itshardtofindagoodname/hpt/internal/state"
 )
 
 const usage = `usage: hpt                      go to the home folder

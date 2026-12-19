@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/index"
+	"github.com/Itshardtofindagoodname/hpt/internal/index"
 )
 
 // Overflow is sent as an event path when the OS dropped events: do a full rescan.

@@ -36,13 +36,13 @@ Folders only: hpt never indexes or matches files. A small background watcher kee
 macOS and Linux:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.sh | sh
 ```
 
 Windows (run in PowerShell 5.1 or 7; Git Bash is set up too if you have it):
 
 ```powershell
-irm https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.ps1 | iex
+irm https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.ps1 | iex
 ```
 
 Open a new terminal afterwards. The installer needs **no admin rights**. It first asks whether you want **auto** or **manual**:
@@ -69,7 +69,7 @@ What it changes:
 hpt --update
 ```
 
-It downloads the latest [GitHub Release](https://github.com/debarjunthakur/hpt/releases), verifies its SHA-256, replaces `hpt-helper` and the shell functions, and restarts the watcher if you have one. Your profiles, settings and index stay as they are. If you already have the latest release it says so and changes nothing. Open a new terminal afterwards. It runs the installer's update mode, fetched from this repository's `main` branch (in Git Bash that is the PowerShell installer).
+It downloads the latest [GitHub Release](https://github.com/Itshardtofindagoodname/hpt/releases), verifies its SHA-256, replaces `hpt-helper` and the shell functions, and restarts the watcher if you have one. Your profiles, settings and index stay as they are. If you already have the latest release it says so and changes nothing. Open a new terminal afterwards. It runs the installer's update mode, fetched from this repository's `main` branch (in Git Bash that is the PowerShell installer).
 
 If you installed a shell after installing hpt, run the installer again to set it up.
 
@@ -229,7 +229,7 @@ Whenever a way fails, the next one takes over, so the last line always works.
 | Checked by CI only, on every push | macOS (its bash 3.2, zsh, fish and PowerShell 7) |
 | **Untested** | iTerm2, Terminal.app, kitty, WezTerm, GNOME Terminal, Konsole, zellij, tabs (as opposed to windows) in XFCE Terminal, real SSH sessions, a human clicking in a terminal, and `codex` and `agy` themselves |
 
-If your terminal does the wrong thing, [open an issue](https://github.com/debarjunthakur/hpt/issues).
+If your terminal does the wrong thing, [open an issue](https://github.com/Itshardtofindagoodname/hpt/issues).
 
 ## Configuration
 
@@ -277,11 +277,11 @@ Measured on this repo's test machines (1,000,000 folders): scan 22-26 s cold (6-
 ## Uninstall
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.sh | sh -s -- --uninstall
+curl -fsSL https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.sh | sh -s -- --uninstall
 ```
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.ps1))) -Uninstall
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.ps1))) -Uninstall
 ```
 
 It lists what it will remove and asks first. It removes the service or task, the lines and files it added to your shells, the binaries, the cache and the list of recent folders. Your `roots`, `exclude`, `commands` and `defaults` files are kept. (`hpt-helper --uninstall` alone removes the service and cache.)
@@ -411,7 +411,7 @@ No pull request needed: put a line in your `commands` file (see [Configuration](
 
 ### Bigger changes
 
-Bug reports and ideas are welcome as [issues](https://github.com/debarjunthakur/hpt/issues). Please open one before a large change, so the design can be agreed first.
+Bug reports and ideas are welcome as [issues](https://github.com/Itshardtofindagoodname/hpt/issues). Please open one before a large change, so the design can be agreed first.
 
 | Where | What is there |
 |---|---|

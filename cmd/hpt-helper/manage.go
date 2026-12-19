@@ -9,10 +9,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/config"
-	"github.com/debarjunthakur/hpt/internal/ipc"
-	"github.com/debarjunthakur/hpt/internal/service"
-	"github.com/debarjunthakur/hpt/shell"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/ipc"
+	"github.com/Itshardtofindagoodname/hpt/internal/service"
+	"github.com/Itshardtofindagoodname/hpt/shell"
 )
 
 func cmdInit(args []string) error {

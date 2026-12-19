@@ -8,8 +8,8 @@ import (
 	"net"
 	"time"
 
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
 	"github.com/Microsoft/go-winio"
-	"github.com/debarjunthakur/hpt/internal/config"
 )
 
 // Address is the named pipe name. It is derived from the data dir so each

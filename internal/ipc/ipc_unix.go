@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
 )
 
 // Address is the socket path.

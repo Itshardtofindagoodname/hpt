@@ -15,7 +15,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/index"
+	"github.com/Itshardtofindagoodname/hpt/internal/index"
 )
 
 var words = []string{"src", "app", "lib", "docs", "api", "web", "core", "utils", "test", "build", "assets", "models",

@@ -31,7 +31,7 @@ function _hpt_update
         echo "hpt: cannot find hpt-helper" >&2
         return 1
     end
-    set -l base https://raw.githubusercontent.com/debarjunthakur/hpt/main/install
+    set -l base https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install
     if string match -qr '^(MINGW|MSYS|CYGWIN)' -- (command uname -s)
         # on Windows the PowerShell installer owns the programs
         env HPT_INSTALL_DIR=(command cygpath -w (command dirname $helper)) powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "& ([scriptblock]::Create((irm $base/install.ps1))) -Update"

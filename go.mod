@@ -1,4 +1,4 @@
-module github.com/debarjunthakur/hpt
+module github.com/Itshardtofindagoodname/hpt
 
 go 1.27.3
 

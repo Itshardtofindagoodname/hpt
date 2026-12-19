@@ -5,10 +5,10 @@ import (
 	"os"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/config"
-	"github.com/debarjunthakur/hpt/internal/index"
-	"github.com/debarjunthakur/hpt/internal/ipc"
-	"github.com/debarjunthakur/hpt/internal/watch"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/index"
+	"github.com/Itshardtofindagoodname/hpt/internal/ipc"
+	"github.com/Itshardtofindagoodname/hpt/internal/watch"
 )
 
 // cmdLookup answers query and complete: from the watcher if it runs, else from the cache file.

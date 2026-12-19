@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/debarjunthakur/hpt/internal/launch"
-	"github.com/debarjunthakur/hpt/internal/state"
+	"github.com/Itshardtofindagoodname/hpt/internal/launch"
+	"github.com/Itshardtofindagoodname/hpt/internal/state"
 )
 
 // opening records what would get tabs; the last `left` jobs cannot be opened.

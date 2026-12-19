@@ -8,12 +8,12 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/debarjunthakur/hpt/internal/app"
-	"github.com/debarjunthakur/hpt/internal/config"
-	"github.com/debarjunthakur/hpt/internal/ipc"
-	"github.com/debarjunthakur/hpt/internal/launch"
-	"github.com/debarjunthakur/hpt/internal/picker"
-	"github.com/debarjunthakur/hpt/internal/watch"
+	"github.com/Itshardtofindagoodname/hpt/internal/app"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/ipc"
+	"github.com/Itshardtofindagoodname/hpt/internal/launch"
+	"github.com/Itshardtofindagoodname/hpt/internal/picker"
+	"github.com/Itshardtofindagoodname/hpt/internal/watch"
 )
 
 // cmdRun is what the shell functions call:

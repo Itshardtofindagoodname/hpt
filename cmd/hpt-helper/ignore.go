@@ -8,11 +8,11 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/debarjunthakur/hpt/internal/config"
-	"github.com/debarjunthakur/hpt/internal/index"
-	"github.com/debarjunthakur/hpt/internal/ipc"
-	"github.com/debarjunthakur/hpt/internal/service"
-	"github.com/debarjunthakur/hpt/internal/watch"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/index"
+	"github.com/Itshardtofindagoodname/hpt/internal/ipc"
+	"github.com/Itshardtofindagoodname/hpt/internal/service"
+	"github.com/Itshardtofindagoodname/hpt/internal/watch"
 )
 
 // cmdIgnore adds folder names to the exclude file and drops those folders from the index.

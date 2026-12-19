@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/debarjunthakur/hpt/internal/config"
-	"github.com/debarjunthakur/hpt/internal/state"
+	"github.com/Itshardtofindagoodname/hpt/internal/config"
+	"github.com/Itshardtofindagoodname/hpt/internal/state"
 )
 
 const recentShown = 20

@@ -28,7 +28,7 @@ _hpt_known_commands() {
 
 # hpt --update: run the installer's update mode on the folder hpt-helper is in.
 _hpt_update() {
-  local helper tmp rc url=https://raw.githubusercontent.com/debarjunthakur/hpt/main/install/install.sh
+  local helper tmp rc url=https://raw.githubusercontent.com/Itshardtofindagoodname/hpt/main/install/install.sh
   helper=$(command -v "${HPT_HELPER:-hpt-helper}") || { echo "hpt: cannot find hpt-helper" >&2; return 1; }
   case $(command uname -s) in
     MINGW*|MSYS*|CYGWIN*) # on Windows the PowerShell installer owns the programs
