@@ -327,7 +327,7 @@ function Install-Hpt {
     Build-Steps
     Say ''
     if ($HptState.Mode -eq 'auto') {
-        $roots = if ($env:HPT_ROOTS) { $env:HPT_ROOTS } else { "$HOME (your home folder; change it in ~\.hpt\roots)" }
+        $roots = if ($env:HPT_ROOTS) { $env:HPT_ROOTS } else { "$HOME and the root of other fixed drives (change it in ~\.hpt\roots)" }
         Say 'hpt will do the following (no admin rights needed):'
         Say "  Shells found: $(Get-ShellsFound)"
         Say "  Folders indexed: $roots"

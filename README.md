@@ -238,7 +238,7 @@ Settings live in `~/.config/hpt/` (Windows: `%USERPROFILE%\.hpt\`). All files ar
 | File / variable | Meaning | Default |
 |---|---|---|
 | `HPT_ROOTS` | folders to index, colon-separated (Windows: semicolon); overrides `roots` | - |
-| `roots` | folders to index, one per line | your home folder |
+| `roots` | folders to index, one per line | your home folder, plus the root of every other fixed drive on Windows (e.g. `D:\`) |
 | `exclude` | extra folder names never indexed or entered (`hpt ignore` adds to it) | built in: `node_modules .git .cache .npm .Trash dist target` |
 | `commands` | your own commands for `hpt COMMAND TARGET`: `name` runs `name .`; `name=args` runs `name args` (may be empty). A line here wins over a built-in of the same name | built-ins from `_.json` |
 | `defaults` | the folders you chose with "Open this folder every time?"; written by hpt (command, name, folder) | - |

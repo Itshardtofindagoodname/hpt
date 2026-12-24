@@ -71,7 +71,8 @@ func RecentPath() string { return filepath.Join(DataDir(), "recent") }
 // LogPath is the watcher log file.
 func LogPath() string { return filepath.Join(DataDir(), "watcher.log") }
 
-// Roots returns the folders to index: HPT_ROOTS, else the roots file, else home.
+// Roots returns the folders to index: HPT_ROOTS, else the roots file, else
+// the default roots (home, plus the root of every other fixed drive on Windows).
 func Roots() []string {
 	if env := os.Getenv("HPT_ROOTS"); env != "" {
 		return cleanRoots(strings.Split(env, string(os.PathListSeparator)))
@@ -79,7 +80,7 @@ func Roots() []string {
 	if lines := ReadLines(filepath.Join(SettingsDir(), "roots")); len(lines) > 0 {
 		return cleanRoots(lines)
 	}
-	return []string{Home()}
+	return append([]string{Home()}, extraRoots()...)
 }
 
 // Excludes returns the default excluded names plus the user's exclude file (lowercased).

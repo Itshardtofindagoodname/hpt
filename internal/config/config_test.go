@@ -11,8 +11,8 @@ func TestRootsPrecedence(t *testing.T) {
 	dir := t.TempDir()
 	t.Setenv("HPT_CONFIG_DIR", dir)
 	t.Setenv("HPT_ROOTS", "")
-	if got := Roots(); len(got) != 1 || got[0] != Home() {
-		t.Fatalf("default should be the home folder, got %v", got)
+	if got := Roots(); len(got) == 0 || got[0] != Home() {
+		t.Fatalf("default should start with the home folder, got %v", got)
 	}
 	a, b := filepath.Join(dir, "a"), filepath.Join(dir, "b")
 	os.WriteFile(filepath.Join(dir, "roots"), []byte("# my projects\n"+a+"   # trailing comment\n\n"+b+"\n"), 0o644)
